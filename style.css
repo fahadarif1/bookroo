@@ -1,0 +1,32 @@
+.btn {
+    border-radius: 50px;
+    width: 120px;
+    height: 50px;
+    color:#b3e6fd ;
+}
+.fw-bold1{
+    position: absolute;
+    top: 400px;
+    color: #7abede;
+    font-size:medium;
+    text-align: center;
+    padding-left: 30px;
+}
+.img{
+    border-radius: 20px;
+    width: 200px;
+    gap: 20px;
+  
+}
+
+.py1-5{
+    padding-left: 150px;
+}
+.card{
+    border-radius: 20px;
+    padding: 0px;
+}
+.ajud{
+    width: 1250px;
+    
+}
